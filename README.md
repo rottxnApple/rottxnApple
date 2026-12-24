@@ -13,7 +13,3 @@
 
 
 
-<p align=center> <img src="https://file.garden/apUsT7AyQFFeQMyv/Senza%20titolo%20237_20260831110356.png" alt="mace" width=50 height=40>
-
-
-still a wip
